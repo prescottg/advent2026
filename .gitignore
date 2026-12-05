@@ -1,3 +1,4 @@
 .DS_Store
 # AoC asks that puzzle inputs not be shared publicly
 input.txt
+__pycache__/
